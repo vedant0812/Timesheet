@@ -1,0 +1,36 @@
+modules:
+  jira:globalPage:
+    - key: whizible-hello-world-page
+      resource: main
+      resolver:
+        function: resolver
+      title: Whizible
+      layout: blank
+      icon: resource:main;Whizible Logo.png
+      
+
+  function:
+    - key: resolver
+      handler: index.handler
+
+resources:
+  - key: main
+    path: static/hello-world/build
+
+permissions:
+  content:
+    styles:
+      - unsafe-inline
+  scopes:
+    - read:jira-user
+    - read:jira-work
+    - read:issue:jira
+    - read:project:jira
+    - storage:app
+
+app:
+  runtime:
+    name: nodejs22.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/ec1b16af-666c-4c26-8b29-5ed32d11f6b8

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Whizible Timesheet</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+                'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+                sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            background-color: #f4f5f7;
+            color: #172b4d;
+            line-height: 1.4;
+        }
+        
+        #root {
+            min-height: 100vh;
+            width: 100%;
+        }
+        
+        /* Reset default styles */
+        h1, h2, h3, h4, h5, h6 {
+            margin: 0;
+            padding: 0;
+        }
+        
+        ul, ol {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        
+        button {
+            font-family: inherit;
+        }
+        
+        input, select, textarea {
+            font-family: inherit;
+        }
+        
+        /* Ensure proper scrolling */
+        html, body {
+            overflow-x: auto;
+            overflow-y: auto;
+        }
+        
+        /* Fix for flexbox issues */
+        .flex-container {
+            display: flex;
+            min-width: 0;
+        }
+        
+        /* Ensure proper text rendering */
+        * {
+            text-rendering: optimizeLegibility;
+        }
+    </style>
+</head>
+<body>
+<noscript>You need to enable JavaScript to run this app.</noscript>
+<div id="root"></div>
+</body>
+</html>
